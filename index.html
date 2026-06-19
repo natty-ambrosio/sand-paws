@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sand Paws — Pet Sitting · Northern Beaches, Sydney</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#" class="nav__logo">Sand Paws</a>
+    <nav class="nav__links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--outline">Book now</a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__illustration" aria-hidden="true">
+      <svg class="hero__svg" viewBox="0 0 520 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Sun -->
+        <circle cx="420" cy="80" r="54" fill="#FFF3E0" />
+        <circle cx="420" cy="80" r="38" fill="#FFD9A0" />
+        <!-- Waves -->
+        <path d="M0 310 Q65 285 130 310 Q195 335 260 310 Q325 285 390 310 Q455 335 520 310 L520 420 L0 420 Z" fill="#C9E8F0"/>
+        <path d="M0 340 Q65 318 130 340 Q195 362 260 340 Q325 318 390 340 Q455 362 520 340 L520 420 L0 420 Z" fill="#A8D8E8"/>
+        <path d="M0 370 Q65 352 130 370 Q195 388 260 370 Q325 352 390 370 Q455 388 520 370 L520 420 L0 420 Z" fill="#7EC8DB"/>
+        <!-- Sand -->
+        <ellipse cx="260" cy="380" rx="260" ry="55" fill="#F5E6C8"/>
+        <!-- Dog body -->
+        <ellipse cx="220" cy="295" rx="55" ry="38" fill="#D4A96A"/>
+        <!-- Dog head -->
+        <circle cx="268" cy="268" r="32" fill="#D4A96A"/>
+        <!-- Dog ear left -->
+        <ellipse cx="252" cy="248" rx="12" ry="18" fill="#C08840" transform="rotate(-20 252 248)"/>
+        <!-- Dog ear right -->
+        <ellipse cx="285" cy="245" rx="12" ry="18" fill="#C08840" transform="rotate(20 285 245)"/>
+        <!-- Dog snout -->
+        <ellipse cx="278" cy="280" rx="14" ry="10" fill="#E8C080"/>
+        <!-- Dog nose -->
+        <ellipse cx="278" cy="274" rx="6" ry="4" fill="#5C3A1E"/>
+        <!-- Dog eye -->
+        <circle cx="260" cy="263" r="4" fill="#3D2B1F"/>
+        <circle cx="258" cy="261" r="1.5" fill="white"/>
+        <!-- Dog tail -->
+        <path d="M168 280 Q140 240 155 215 Q165 200 175 215" stroke="#C08840" stroke-width="10" stroke-linecap="round" fill="none"/>
+        <!-- Dog paws -->
+        <ellipse cx="192" cy="330" rx="14" ry="10" fill="#C08840"/>
+        <ellipse cx="220" cy="334" rx="14" ry="10" fill="#C08840"/>
+        <!-- Cat body -->
+        <ellipse cx="340" cy="300" rx="40" ry="30" fill="#B0BEC5"/>
+        <!-- Cat head -->
+        <circle cx="372" cy="274" r="26" fill="#B0BEC5"/>
+        <!-- Cat ears -->
+        <polygon points="358,254 352,235 368,248" fill="#90A4AE"/>
+        <polygon points="382,252 390,233 374,248" fill="#90A4AE"/>
+        <!-- Cat eye left -->
+        <ellipse cx="364" cy="272" rx="4" ry="5" fill="#4CAF50"/>
+        <circle cx="364" cy="272" r="2" fill="#1B5E20"/>
+        <!-- Cat eye right -->
+        <ellipse cx="380" cy="272" rx="4" ry="5" fill="#4CAF50"/>
+        <circle cx="380" cy="272" r="2" fill="#1B5E20"/>
+        <!-- Cat nose -->
+        <polygon points="372,279 369,283 375,283" fill="#F06292"/>
+        <!-- Cat whiskers -->
+        <line x1="345" y1="280" x2="366" y2="281" stroke="#78909C" stroke-width="1.2"/>
+        <line x1="345" y1="284" x2="366" y2="283" stroke="#78909C" stroke-width="1.2"/>
+        <line x1="378" y1="281" x2="399" y2="280" stroke="#78909C" stroke-width="1.2"/>
+        <line x1="378" y1="283" x2="399" y2="284" stroke="#78909C" stroke-width="1.2"/>
+        <!-- Cat tail -->
+        <path d="M302 308 Q280 320 285 340 Q288 355 300 350" stroke="#90A4AE" stroke-width="9" stroke-linecap="round" fill="none"/>
+        <!-- Paw prints in sand -->
+        <g fill="#C9A96E" opacity="0.6">
+          <ellipse cx="120" cy="368" rx="5" ry="4"/>
+          <ellipse cx="108" cy="362" rx="3" ry="2.5"/>
+          <ellipse cx="115" cy="360" rx="3" ry="2.5"/>
+          <ellipse cx="124" cy="361" rx="3" ry="2.5"/>
+          <ellipse cx="131" cy="364" rx="3" ry="2.5"/>
+        </g>
+        <g fill="#C9A96E" opacity="0.6">
+          <ellipse cx="155" cy="375" rx="5" ry="4"/>
+          <ellipse cx="143" cy="369" rx="3" ry="2.5"/>
+          <ellipse cx="150" cy="367" rx="3" ry="2.5"/>
+          <ellipse cx="159" cy="368" rx="3" ry="2.5"/>
+          <ellipse cx="166" cy="371" rx="3" ry="2.5"/>
+        </g>
+        <!-- Leash -->
+        <path d="M268 300 Q290 320 320 335" stroke="#8BC34A" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.7"/>
+      </svg>
+    </div>
+    <div class="hero__content">
+      <p class="hero__location">Northern Beaches, Sydney</p>
+      <h1 class="hero__headline">Your pet's home<br/><em>away from home</em></h1>
+      <p class="hero__sub">Caring, professional pet sitting for dogs and cats — right here on the northern beaches.</p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn btn--primary">Book a session</a>
+        <a href="#services" class="btn btn--ghost">Our services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section__title">What we offer</h2>
+      <p class="section__sub">Tailored care for your furry family members</p>
+      <div class="services__grid">
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="12" r="6" fill="#A8D8E8"/>
+              <path d="M24 18 C14 18 8 28 8 36 L40 36 C40 28 34 18 24 18Z" fill="#A8D8E8"/>
+              <circle cx="14" cy="36" r="5" fill="#7EC8DB"/>
+              <circle cx="34" cy="36" r="5" fill="#7EC8DB"/>
+              <path d="M10 42 Q24 38 38 42" stroke="#7EC8DB" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            </svg>
+          </div>
+          <h3>Dog Walking</h3>
+          <p>Daily beach walks and neighbourhood adventures. Your dog gets exercise, socialisation, and fresh salty air.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8" y="20" width="32" height="22" rx="6" fill="#FFD9A0"/>
+              <rect x="14" y="12" width="8" height="12" rx="4" fill="#FFD9A0"/>
+              <rect x="26" y="12" width="8" height="12" rx="4" fill="#FFD9A0"/>
+              <circle cx="24" cy="30" r="5" fill="#F5E6C8"/>
+              <path d="M20 35 Q24 38 28 35" stroke="#D4A96A" stroke-width="1.5" fill="none"/>
+            </svg>
+          </div>
+          <h3>Pet Sitting</h3>
+          <p>We come to your home so your pet stays comfortable in their own space. Feeding, playtime, cuddles — all sorted.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 32 Q24 12 40 32" fill="#C9E8F0"/>
+              <rect x="12" y="30" width="24" height="14" rx="4" fill="#A8D8E8"/>
+              <rect x="20" y="34" width="8" height="10" rx="2" fill="#7EC8DB"/>
+              <!-- moon -->
+              <path d="M34 10 A8 8 0 1 1 42 18 A6 6 0 1 0 34 10Z" fill="#FFD9A0"/>
+              <!-- stars -->
+              <circle cx="12" cy="10" r="1.5" fill="#FFD9A0"/>
+              <circle cx="20" cy="6" r="1" fill="#FFD9A0"/>
+              <circle cx="8" cy="18" r="1" fill="#FFD9A0"/>
+            </svg>
+          </div>
+          <h3>Overnight Stays</h3>
+          <p>Amanda stays at your home overnight, so your pet wakes up to a familiar face — no kennel stress, just calm care.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__illustration" aria-hidden="true">
+        <svg viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="140" cy="140" r="130" fill="#EEF7FA"/>
+          <!-- Person silhouette -->
+          <circle cx="140" cy="90" r="36" fill="#D4A96A"/>
+          <path d="M90 200 C90 155 100 145 140 145 C180 145 190 155 190 200 L190 220 L90 220 Z" fill="#C9E8F0"/>
+          <!-- Small dog on lap -->
+          <ellipse cx="155" cy="210" rx="28" ry="18" fill="#D4A96A"/>
+          <circle cx="175" cy="196" r="16" fill="#D4A96A"/>
+          <ellipse cx="168" cy="188" rx="7" ry="10" fill="#C08840" transform="rotate(-15 168 188)"/>
+          <ellipse cx="182" cy="187" rx="7" ry="10" fill="#C08840" transform="rotate(15 182 187)"/>
+          <ellipse cx="178" cy="200" rx="8" ry="5" fill="#E8C080"/>
+          <circle cx="169" cy="194" r="3" fill="#3D2B1F"/>
+          <!-- heart -->
+          <path d="M130 130 C130 122 120 118 115 125 C110 132 120 142 130 150 C140 142 150 132 145 125 C140 118 130 122 130 130Z" fill="#F06292" opacity="0.7"/>
+        </svg>
+      </div>
+      <div class="about__text">
+        <h2 class="section__title">Hi, I'm Amanda</h2>
+        <p>I'm a lifelong animal lover living on the northern beaches of Sydney. I started Sand Paws because I wanted to offer pet owners something I was always looking for — someone who treats your pet like their own.</p>
+        <p>Whether it's a sunrise walk on Manly Beach or an overnight stay while you're away, I bring the same warmth and attention to every visit.</p>
+        <div class="about__badges">
+          <span class="badge">Northern Beaches local</span>
+          <span class="badge">Dogs &amp; cats welcome</span>
+          <span class="badge">Fully insured</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__info">
+        <h2 class="section__title">Get in touch</h2>
+        <p>Ready to book or have a question? Send a message or reach out directly — I'd love to meet your pet.</p>
+        <a href="https://wa.me/61400000000?text=Hi%20Amanda!%20I%27d%20like%20to%20book%20a%20pet%20sitting%20session%20with%20Sand%20Paws." class="btn btn--whatsapp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chat on WhatsApp
+        </a>
+        <p class="contact__phone">Or call: <a href="tel:+61400000000">0400 000 000</a></p>
+        <p class="contact__note">Based in the Northern Beaches — serving Manly, Dee Why, Narrabeen, Avalon &amp; surrounds.</p>
+      </div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="pet">Pet name &amp; type</label>
+          <input type="text" id="pet" name="pet" placeholder="Milo, Golden Retriever" />
+        </div>
+        <div class="form-group">
+          <label for="service">Service interested in</label>
+          <select id="service" name="service">
+            <option value="">Select a service…</option>
+            <option>Dog Walking</option>
+            <option>Pet Sitting</option>
+            <option>Overnight Stay</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me a bit about your pet and what you need…"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send message</button>
+        <p class="form__success" id="formSuccess" hidden>Thanks! Amanda will be in touch shortly.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p class="footer__logo">Sand Paws</p>
+    <p>Northern Beaches, Sydney &nbsp;·&nbsp; <a href="mailto:hello@sandpaws.com.au">hello@sandpaws.com.au</a></p>
+    <p class="footer__copy">&copy; 2026 Sand Paws. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
